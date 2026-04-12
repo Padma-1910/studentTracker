@@ -8,7 +8,7 @@
     "lint": "eslint .",
     "start": "react-native start",
     "test": "jest",
-    "distribute:android": "cd android && ./gradlew assembleRelease appDistributionUploadRelease"
+    "distribute:android": "cd android && gradlew assembleRelease appDistributionUploadRelease"
   },
   "dependencies": {
     "@react-native-async-storage/async-storage": "^1.23.1",
