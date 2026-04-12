@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "334695139266",
+    "project_id": "studenttracker-d7da3",
+    "storage_bucket": "studenttracker-d7da3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:334695139266:android:f0ff1334f76f2ff84f385b",
+        "android_client_info": {
+          "package_name": "com.studenttracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyClqr1ul4HNt24Vtn1SY9WPSOwBajdiKHw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
