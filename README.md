@@ -62,6 +62,38 @@ npx react-native run-android
 
 ---
 
+## 📲 App Distribution (Testing)
+
+I have set up **Firebase App Distribution** to help you share the app with up to 50+ testers.
+
+### setup steps for you:
+1.  **Install Firebase CLI**: 
+    ```bash
+    npm install -g firebase-tools
+    ```
+2.  **Login**:
+    ```bash
+    firebase login
+    ```
+3.  **Find your App ID**:
+    - Go to [Firebase Console](https://console.firebase.google.com/) > Project Settings.
+    - Copy your **App ID** (e.g., `1:12345:android:abc`).
+4.  **Register Testers**:
+    - Go to **App Distribution** in the Firebase sidebar.
+    - Add the email addresses of the people you want to test the app.
+
+### How to Deploy:
+Simply run the following command from the project root:
+```bash
+npm run distribute:android
+```
+This will automatically:
+- Build a fresh Release APK.
+- Upload it to Firebase.
+- Notify your testers via email.
+
+---
+
 ## 🛠 Tech Stack
 - **Framework**: React Native
 - **Styling**: Custom Liquid Glass System (Vanilla CSS-in-JS + SVG Refraction)
